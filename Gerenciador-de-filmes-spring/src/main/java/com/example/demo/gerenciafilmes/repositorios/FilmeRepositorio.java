@@ -15,7 +15,7 @@ public interface FilmeRepositorio extends JpaRepository<Filme, Long> {
 	public List<Filme> findByOrderByNomeAsc();
 	public List<Filme> findByDiretorOrderByNomeAsc(Diretor diretor);
 	public List<Filme> findByNotaGreaterThanEqualOrderByNome(float Nota);
-	@Query(value = "SELECT * FROM cf-filme as u inner join cf-filme_elenco as e on e.filme_id=u.id WHERE elenco_id=:id order by nome", nativeQuery = true)
+	@Query(value = "SELECT * FROM cf_filme as u inner join cf_filme_elenco as e on e.filme_id=u.id WHERE elenco_id=:id order by nome", nativeQuery = true)
 	public List<Filme> findByAtorOrderByNome(Long id);
 	
 }

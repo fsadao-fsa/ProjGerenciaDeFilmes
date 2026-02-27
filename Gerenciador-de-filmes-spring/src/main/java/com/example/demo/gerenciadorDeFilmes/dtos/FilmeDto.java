@@ -1,7 +1,6 @@
 package com.example.demo.gerenciadorDeFilmes.dtos;
 
 import java.io.Serializable;
-
 import java.util.HashSet;
 import java.util.Objects;
 import java.util.Set;
@@ -10,8 +9,6 @@ import com.example.demo.entidade.Filme;
 import com.example.demo.entidade.ator;
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import com.example.demo.gerenciadorDeFilmes.dtos.DiretorDto;
-import com.example.demo.gerenciadorDeFilmes.dtos.AtorDto;
 
 public class FilmeDto implements Serializable {
 
