@@ -3,6 +3,7 @@ package com.example.demo.gerenciadorDeFilmes.controladores;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -14,6 +15,10 @@ import com.example.demo.gerenciadorDeFilmes.dtos.DiretorDto;
 import com.example.demo.gerenciadorDeFilmes.dtos.FilmeDto;
 import com.example.demo.gerenciadorDeFilmes.servicos.FilmeServico;
 
+/*@CrossOrigin ele faz com que o backend passe a escutar a requisição de outra aplicação, como a nossa em react.
+Se retirar a aplicação react, frontend não recupera nada.
+*/
+@CrossOrigin
 @RestController
 public class FilmeControlador {
 
